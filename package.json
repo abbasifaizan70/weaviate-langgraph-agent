@@ -1,0 +1,23 @@
+{
+  "name": "assessment-app",
+  "version": "1.0.0",
+  "description": "Weaviate + LangGraph delegating agent assessment",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "seed": "node src/weaviate/seed.js",
+    "setup-weaviate": "node src/weaviate/schema.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.25",
+    "@langchain/google": "^0.1.0",
+    "@langchain/groq": "^1.1.1",
+    "@langchain/langgraph": "^0.2.0",
+    "@langchain/ollama": "^1.2.3",
+    "@langchain/openai": "^1.2.8",
+    "dotenv": "^17.3.1",
+    "weaviate-client": "^3.9.0",
+    "zod": "^3.23.0"
+  }
+}
